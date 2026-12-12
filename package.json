@@ -36,6 +36,7 @@
 		"oxfmt": "^0.81.0",
 		"oxlint": "^1.90.0",
 		"playwright": "latest",
+		"sass-embedded": "^1.109.0",
 		"storybook": "^10.6.9",
 		"typescript": "~7.0.2",
 		"vite": "^8.3.6",
